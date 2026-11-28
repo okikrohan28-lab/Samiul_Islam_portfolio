@@ -1,0 +1,12 @@
+# Dependencies & build output (built automatically by Render)
+node_modules/
+dist/
+.vite/
+
+# Raw duplicate 3D source backups (already copied into public/videos/)
+samiul_3d_content/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ECEEF9"/>
+      <stop offset="55%" stop-color="#DFE3F6"/>
+      <stop offset="100%" stop-color="#D2D7F0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(300 280) rotate(90) scale(260)">
+      <stop offset="0%" stop-color="#5E67E6" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#5E67E6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="760" fill="url(#bg)"/>
+  <rect width="600" height="760" fill="url(#glow)"/>
+  <circle cx="300" cy="245" r="88" fill="#303030" fill-opacity="0.12"/>
+  <circle cx="300" cy="245" r="87" stroke="#5E67E6" stroke-opacity="0.28" stroke-width="2"/>
+  <path d="M132 760C132 612 206 510 300 510C394 510 468 612 468 760" fill="#303030" fill-opacity="0.10"/>
+  <path d="M133 760C133 612.8 206.6 511 300 511C393.4 511 467 612.8 467 760" stroke="#5E67E6" stroke-opacity="0.25" stroke-width="2"/>
+  <text x="300" y="262" text-anchor="middle" fill="#303030" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="52" letter-spacing="-2">SI</text>
+  <text x="300" y="618" text-anchor="middle" fill="#303030" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="22" letter-spacing="4">MD SAMIUL ISLAM</text>
+  <text x="300" y="650" text-anchor="middle" fill="#5E67E6" font-family="system-ui, -apple-system, sans-serif" font-weight="600" font-size="14" letter-spacing="2">DHAKA, BANGLADESH</text>
+</svg>

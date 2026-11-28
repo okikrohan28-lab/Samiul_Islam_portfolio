@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      document.querySelector('meta[name="color-scheme"]').content =
+        localStorage.getItem('color-scheme') ?? 'light dark';
+    } catch {}
+  </script>
+  <title>MD Samiul Islam | Marketing, Client Servicing &amp; 3D Visualization Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of MD Samiul Islam — BBA Marketing (MIS Minor) candidate at East West University, Client Servicing at Grey Advertising Bangladesh Ltd, and 3D Product Visualizer."
+  >
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Antonio:wght@700&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="/src/styles/tokens.css">
+  <link rel="stylesheet" href="/src/styles/base.css">
+  <link rel="stylesheet" href="/src/styles/components.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header id="site-header" class="site-header"></header>
+
+  <main id="main-content" tabindex="-1">
+    <!-- 1. Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-left">
+            <p class="hero-kicker">MD Samiul Islam</p>
+            <h1 class="hero-word">
+              MARKETING <span class="visually-hidden">Creative Portfolio of MD Samiul Islam</span>
+            </h1>
+          </div>
+
+          <div class="hero-center">
+            <div class="portrait-frame">
+              <img
+                src="/images/samiul-hero-photo.jpg"
+                alt="MD Samiul Islam wearing a dark suit and patterned blue tie"
+                width="1080"
+                height="1350"
+                fetchpriority="high"
+              >
+            </div>
+            <div class="hi-badge" aria-hidden="true">Hi</div>
+          </div>
+
+          <div class="hero-right">
+            <p class="hero-word font-display" aria-hidden="true">CREATIVE</p>
+            <p class="hero-subtitle">
+              BBA Marketing (MIS Minor) candidate at East West University — Client Servicing at Grey Advertising Bangladesh &amp; 3D Product Visualizer.
+            </p>
+            <div class="hero-meta-bar">
+              <span>Dhaka, Bangladesh</span>
+              <span aria-hidden="true">&middot;</span>
+              <span>23+ 3D Projects</span>
+              <span aria-hidden="true">&middot;</span>
+              <span>156 AI Data Deliverables</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. What I Can Do For You (Services) -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="split-grid">
+          <div>
+            <div class="section-head">
+              <h2 class="section-title">WHAT I CAN DO FOR YOU</h2>
+              <p class="section-subtitle">
+                From agency client servicing on GP Digital campaigns to photorealistic 3D product visualization and MIS-driven marketing insights.
+              </p>
+            </div>
+            <div id="services-accordion" class="accordion-list"></div>
+          </div>
+
+          <div class="media-tilt-wrap reveal-on-scroll">
+            <div class="media-tilt-card media-tilt-card--right">
+              <img
+                src="/images/workspace-studio.jpg"
+                alt="Creative marketer and 3D designer desk setup displaying brand boards and 3D product renders"
+                width="900"
+                height="1200"
+                loading="lazy"
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. About Me Section -->
+    <section class="section" id="about-preview">
+      <div class="container">
+        <div class="split-grid">
+          <div>
+            <div class="section-head" style="margin-block-end: 1.5rem;">
+              <h2 class="section-title">ABOUT ME</h2>
+              <p class="section-subtitle">
+                Marketing student (BBA, MIS minor) graduating from East West University in 2026, with hands-on client servicing experience at Grey Advertising Bangladesh Ltd on the GP Digital account, 23 commercial 3D product visualization projects, and 156 Bengali AI/NLP data deliverables.
+              </p>
+            </div>
+
+            <div id="about-kpis" class="kpi-grid"></div>
+
+            <div class="contact-inline-grid">
+              <div>
+                <p class="contact-inline-label">Call Today :</p>
+                <a class="contact-inline-value" href="tel:+8801705361023">+880 1705 361023</a>
+              </div>
+              <div>
+                <p class="contact-inline-label">Email :</p>
+                <a class="contact-inline-value" href="mailto:islammohammadsamiul1@gmail.com">
+                  islammohammadsamiul1@gmail.com
+                </a>
+              </div>
+            </div>
+
+            <div class="social-row" aria-label="Direct links">
+              <a
+                class="social-icon-btn"
+                href="https://www.linkedin.com/in/md-samiul-islam06"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn Profile"
+              >
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5C4.14 3.5 3.25 4.39 3.25 5.5C3.25 6.6 4.14 7.5 5.25 7.5C6.35 7.5 7.25 6.6 7.25 5.5C7.25 4.39 6.35 3.5 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.16 8.22C14.38 8.22 13.48 9.2 13.02 9.94V8.5H9.65C9.7 9.48 9.65 19.5 9.65 19.5H13.02V13.36C13.02 13.02 13.05 12.69 13.15 12.45C13.42 11.78 14.03 11.09 15.07 11.09C16.41 11.09 17.06 12.11 17.06 13.6V19.5H20.44V13.02Z"/>
+                </svg>
+              </a>
+              <a
+                class="social-icon-btn"
+                href="mailto:islammohammadsamiul1@gmail.com"
+                aria-label="Send Email"
+              >
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                </svg>
+              </a>
+              <a
+                class="social-icon-btn"
+                href="tel:+8801705361023"
+                aria-label="Call +880 1705 361023"
+              >
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+              </a>
+            </div>
+
+            <a class="btn-pill" href="/about.html">MY STORY &amp; CV</a>
+          </div>
+
+          <div class="media-tilt-wrap reveal-on-scroll">
+            <div class="media-tilt-card media-tilt-card--left">
+              <img
+                src="/images/samiul-about-photo.jpg"
+                alt="MD Samiul Islam standing outdoors in formal business attire"
+                width="1080"
+                height="1440"
+                loading="lazy"
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Agency & AI Featured Projects Stack -->
+    <section class="section" id="featured-projects">
+      <div class="container">
+        <div class="section-head section-head-centered">
+          <h2 class="section-title">FEATURED WORK</h2>
+          <p class="section-subtitle">
+            Selected agency servicing engagements, campaign reels, and Bengali AI dataset deliverables — plus dedicated showcases below for 3D Environment, Product Visualization, Game Assets, Power BI, and Certifications.
+          </p>
+          <nav class="quick-jump-nav" aria-label="Portfolio Discipline Sections">
+            <a class="quick-jump-link" href="#env-design">3D Environment Design</a>
+            <a class="quick-jump-link" href="#product-viz">3D Product Visualization</a>
+            <a class="quick-jump-link" href="#game-assets">3D Game Asset</a>
+            <a class="quick-jump-link" href="#powerbi-dashboards">Power BI Dashboard</a>
+            <a class="quick-jump-link" href="#certifications">Certifications</a>
+          </nav>
+        </div>
+
+        <div id="featured-projects-stack" class="project-stack project-stack--sticky"></div>
+
+        <div class="section-cta-center">
+          <a class="btn-pill" href="/projects.html">BROWSE ALL PROJECTS</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4A. Separate Section: 3D Environment Design -->
+    <section class="section" id="env-design">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">01 / 3D ENVIRONMENT DESIGN</span>
+          <h2 class="section-title">3D ENVIRONMENT DESIGN</h2>
+          <p class="section-subtitle">
+            Atmospheric architectural worlds, modular scene blockouts, volumetric lighting, and real-time look-dev crafted in Unreal Engine and Blender.
+          </p>
+        </div>
+        <div id="home-env-grid" class="discipline-grid"></div>
+      </div>
+    </section>
+
+    <!-- 4B. Separate Section: 3D Product Visualization (7 Real Video Reels) -->
+    <section class="section" id="product-viz">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">02 / 3D PRODUCT VISUALIZATION</span>
+          <h2 class="section-title">3D PRODUCT VISUALIZATION</h2>
+          <p class="section-subtitle">
+            Commercial 3D product animation reels across consumer tech, audio hardware, cosmetics, and beverage packaging — part of 23+ delivered client projects.
+          </p>
+        </div>
+        <div id="home-product-reels-grid" class="video-reel-grid"></div>
+      </div>
+    </section>
+
+    <!-- 4C. Separate Section: 3D Game Asset -->
+    <section class="section" id="game-assets">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">03 / 3D GAME ASSET</span>
+          <h2 class="section-title">3D GAME ASSET</h2>
+          <p class="section-subtitle">
+            Hard-surface props and real-time game assets engineered with clean topology, normal baking, and PBR texturing in Maya, Substance Painter, and Unreal Engine.
+          </p>
+        </div>
+        <div id="home-game-asset-grid" class="discipline-grid"></div>
+      </div>
+    </section>
+
+    <!-- 4D. Separate Section: Power BI Dashboard -->
+    <section class="section" id="powerbi-dashboards">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">04 / POWER BI DASHBOARD</span>
+          <h2 class="section-title">POWER BI DASHBOARD</h2>
+          <p class="section-subtitle">
+            Executive marketing and MIS analytics dashboards combining Power BI DAX modeling with SQL querying, SPSS testing, and Excel business statistics.
+          </p>
+        </div>
+        <div id="home-powerbi-grid" class="discipline-grid"></div>
+      </div>
+    </section>
+
+    <!-- 4E. Separate Section: Certifications -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">05 / CERTIFICATIONS &amp; CREDENTIALS</span>
+          <h2 class="section-title">CERTIFICATIONS</h2>
+          <p class="section-subtitle">
+            Verified technical certifications, merit scholarships, and university business case competition honors.
+          </p>
+        </div>
+        <div id="home-certifications-grid" class="cert-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script type="module" src="/src/scripts/home.js"></script>
+</body>
+</html>

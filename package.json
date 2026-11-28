@@ -1,0 +1,15 @@
+{
+  "name": "samiul-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Portfolio website for MD Samiul Islam — Marketing, Client Servicing & 3D Product Visualization",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.2.0"
+  }
+}

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      document.querySelector('meta[name="color-scheme"]').content =
+        localStorage.getItem('color-scheme') ?? 'light dark';
+    } catch {}
+  </script>
+  <title>About &amp; CV | MD Samiul Islam</title>
+  <meta
+    name="description"
+    content="Curriculum Vitae, education, agency experience, 3D visualization toolkit, and references for MD Samiul Islam."
+  >
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Antonio:wght@700&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="/src/styles/tokens.css">
+  <link rel="stylesheet" href="/src/styles/base.css">
+  <link rel="stylesheet" href="/src/styles/components.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header id="site-header" class="site-header"></header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="page-hero">
+      <div class="container">
+        <div class="split-grid">
+          <div style="display: grid; gap: 1.25rem;">
+            <span class="category-pill" style="justify-self: start;">MD Samiul Islam &middot; Dhaka</span>
+            <h1 class="section-title" style="font-size: clamp(2.75rem, 1.5rem + 4.5vw, 5.25rem); margin-block-end: 0;">
+              ABOUT ME &amp; CV
+            </h1>
+            <div id="about-story-paragraphs" style="display: grid; gap: 1rem;"></div>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-block-start: 0.5rem;">
+              <a class="btn-pill btn-pill--solid" href="#site-footer">GET IN TOUCH</a>
+              <a
+                class="btn-pill"
+                href="https://www.linkedin.com/in/md-samiul-islam06"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                LINKEDIN
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-center">
+            <div class="portrait-frame">
+              <img
+                src="/images/samiul-about-photo.jpg"
+                alt="MD Samiul Islam standing outdoors in formal business attire"
+                width="1080"
+                height="1440"
+                fetchpriority="high"
+              >
+            </div>
+            <div class="hi-badge" aria-hidden="true">CV</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">WORK EXPERIENCE</h2>
+          <p class="section-subtitle">
+            Hands-on agency servicing at Grey Advertising Bangladesh Ltd and remote AI/NLP data engineering at Lingo Tribe.
+          </p>
+        </div>
+        <div id="experience-list" class="timeline-list"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">EDUCATION</h2>
+          <p class="section-subtitle">
+            Academic foundation in Marketing and Management Information Systems in Dhaka, Bangladesh.
+          </p>
+        </div>
+        <div id="education-list" class="timeline-list"></div>
+      </div>
+    </section>
+
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">CREDENTIALS</span>
+          <h2 class="section-title">CERTIFICATIONS</h2>
+          <p class="section-subtitle">
+            Verified 3D animation certification, merit scholarship, and case competition credentials.
+          </p>
+        </div>
+        <div id="about-certifications-grid" class="cert-grid"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">SKILLS &amp; TOOLKIT</h2>
+          <p class="section-subtitle">
+            Cross-disciplinary capabilities spanning client servicing, marketing strategy, MIS analytics, 3D production, and AI annotation.
+          </p>
+        </div>
+        <div id="skills-grid" class="skills-grid"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">ACHIEVEMENTS, LEADERSHIP &amp; LANGUAGES</h2>
+        </div>
+
+        <div class="more-projects-grid">
+          <article class="bento-card reveal-on-scroll">
+            <div>
+              <span class="bento-badge">Achievements &amp; Certifications</span>
+              <ul id="achievements-list" class="check-list" style="margin-block-start: 1rem;"></ul>
+            </div>
+          </article>
+
+          <article class="bento-card reveal-on-scroll">
+            <div>
+              <span class="bento-badge">Extracurricular &amp; Volunteering</span>
+              <ul id="extracurricular-list" class="check-list" style="margin-block-start: 1rem;"></ul>
+            </div>
+            <div>
+              <p class="contact-inline-label" style="margin-block-end: 0.5rem;">Languages</p>
+              <div id="languages-list" class="tag-cloud"></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="references">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">VERIFIED REFERENCES</h2>
+          <p class="section-subtitle">
+            Professional contacts available for recruitment and background verification.
+          </p>
+        </div>
+        <div id="references-grid" class="more-projects-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script type="module" src="/src/scripts/about.js"></script>
+</body>
+</html>

@@ -1,0 +1,157 @@
+@layer reset {
+  html {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    scrollbar-gutter: stable;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body, h1, h2, h3, h4, p, ul, ol, figure, blockquote, dl, dd {
+    margin: 0;
+  }
+
+  ul, ol {
+    padding: 0;
+  }
+
+  img, picture, video, svg {
+    display: block;
+    max-inline-size: 100%;
+  }
+
+  img {
+    block-size: auto;
+  }
+
+  input, button, textarea, select {
+    font: inherit;
+    color: inherit;
+  }
+
+  [hidden] {
+    display: none !important;
+  }
+}
+
+@layer base {
+  @view-transition {
+    navigation: auto;
+  }
+
+  body {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.5;
+    color: var(--text-primary);
+    background-color: var(--bg-page);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: clip;
+    position: relative;
+  }
+
+  /* Subtle dark-mode architectural grain overlay matching Portavia */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0;
+    background-image: radial-gradient(rgba(255, 255, 255, 0.08) 0.75px, transparent 0.75px);
+    background-size: 18px 18px;
+    transition: opacity 0.25s ease;
+  }
+
+  :root:has(> head > meta[name="color-scheme"][content="dark"]) body::before {
+    opacity: 0.35;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not(:has(> head > meta[name="color-scheme"][content="light"])) body::before {
+      opacity: 0.35;
+    }
+  }
+
+  main, header, footer {
+    position: relative;
+    z-index: 1;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: -0.03em;
+    line-height: 1.02;
+    color: var(--text-strong);
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+    overflow-wrap: break-word;
+  }
+
+  a {
+    color: inherit;
+    text-decoration-thickness: 1.5px;
+    text-underline-offset: 0.2em;
+  }
+
+  :where(a:any-link, button, summary, input, select, textarea, [tabindex="0"]):focus-visible {
+    outline: 3px solid var(--accent-text-on-bg);
+    outline-offset: 3px;
+  }
+
+  @media (forced-colors: active) {
+    :where(a:any-link, button, summary, input, select, textarea, [tabindex="0"]):focus-visible {
+      outline: 3px solid Highlight;
+    }
+  }
+}
+
+@layer utilities {
+  .visually-hidden:where(:not(:focus-within, :active)) {
+    position: absolute !important;
+    clip-path: inset(50%) !important;
+    overflow: hidden !important;
+    width: 1px !important;
+    height: 1px !important;
+    margin: -1px !important;
+    padding: 0 !important;
+    border: 0 !important;
+    white-space: nowrap !important;
+  }
+
+  .skip-link {
+    position: fixed;
+    inset-block-start: 0.75rem;
+    inset-inline-start: 0.75rem;
+    z-index: 200;
+    padding: 0.65rem 1.15rem;
+    border-radius: var(--radius-pill);
+    background: var(--btn-dark-bg);
+    color: var(--btn-dark-fg);
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .container {
+    inline-size: min(var(--container-max), 100% - 2 * var(--gutter));
+    margin-inline: auto;
+  }
+
+  .sr-only-live {
+    position: absolute;
+    clip-path: inset(50%);
+    overflow: hidden;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+  }
+}
